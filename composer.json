@@ -1,0 +1,58 @@
+{
+    "name": "toolnest/india",
+    "type": "project",
+    "description": "ToolNest India - Indian Examination, Government Forms & All-in-One Tools Platform (Laravel 13 Modular Monolith)",
+    "keywords": ["laravel", "php83", "mysql", "indian-exams", "photo-resizer", "pdf-tools", "toolnest"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ext-fileinfo": "*",
+        "ext-gd": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-pdo_mysql": "*",
+        "intervention/image": "^3.11",
+        "laravel/framework": "^13.0",
+        "laravel/tinker": "^2.10",
+        "setasign/fpdf": "^1.8",
+        "setasign/fpdi": "^2.6",
+        "smalot/pdfparser": "^2.11"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.24",
+        "laravel/breeze": "^2.3",
+        "laravel/pint": "^1.20",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "test": [
+            "@php artisan test"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
